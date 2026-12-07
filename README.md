@@ -1,0 +1,1 @@
+# mapeamento-lgpd-loja-ficticia
